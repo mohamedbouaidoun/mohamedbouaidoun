@@ -1,4 +1,4 @@
-# Hi, I'm Mohamed 👋
+# Hi, I'm Mohamed 
 
 AI engineering student at ENSIAS (Rabat, Morocco). I build **complete prototypes, from the sensor to the model**: embedded firmware, IoT, and the machine learning that runs on the data.
 
