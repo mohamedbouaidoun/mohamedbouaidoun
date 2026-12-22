@@ -19,7 +19,22 @@ AI engineering student at ENSIAS (Rabat, Morocco). I build **complete prototypes
 | **MOZART** | Digital library in microservices: chapter summaries and audio made in the background by a local LLM | TypeScript, Kafka, Docker Compose |
 | **rapportensias** | Claude Code skill that writes ENSIAS project reports in LaTeX | LaTeX, Claude Code |
 
-## Tools
-`C/C++` `Python` `TypeScript` `PlatformIO` `Arduino` `PyTorch` `OpenCV` `Docker` `Git` `Linux` `LaTeX`
+## Skills
+
+**Languages**: Python, C/C++ (embedded), TypeScript, JavaScript, SQL, LaTeX, PowerShell, Bash
+
+**AI and data**: PyTorch, TensorFlow / Keras, scikit-learn, NumPy, pandas, SciPy, Matplotlib, Seaborn, Jupyter
+- TinyML on microcontrollers (micromlgen), OpenVINO on Intel Movidius
+- Image processing: Pillow, OpenCV, CompressAI, Tesseract OCR
+
+**Embedded and IoT**
+- Boards: ESP32, ESP32-C3, Arduino, Raspberry Pi 4
+- Sensors: 24 GHz radar (LD2410C), IMU (MPU6050), ultrasonic, Pi camera
+- Protocols and platforms: BLE, UART / serial, MQTT, ThingsBoard, Telegram bots
+- Tools: PlatformIO, Arduino IDE
+
+**Web, mobile and backend**: React, Next.js, React Native (Expo), NestJS, Firebase, PostgreSQL, MongoDB, Apache Kafka, microservices
+
+**Tools**: Git and GitHub, Docker and Docker Compose, VS Code, pytest, Ruff, Linux, Claude Code
 
 📫 Open to freelance missions in IoT, embedded systems and AI.
